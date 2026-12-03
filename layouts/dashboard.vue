@@ -13,31 +13,6 @@
       @search="handleSearch"
     />
 
-    <head>
-      <!-- Smartsupp Live Chat script -->
-      <script type="text/javascript">
-        var _smartsupp = _smartsupp || {};
-        _smartsupp.key = "b7c3ae029edd41deab0f669d417d403afff79216";
-        window.smartsupp ||
-          (function (d) {
-            var s,
-              c,
-              o = (smartsupp = function () {
-                o._.push(arguments);
-              });
-            o._ = [];
-            s = d.getElementsByTagName("script")[0];
-            c = d.createElement("script");
-            c.type = "text/javascript";
-            c.charset = "utf-8";
-            c.async = true;
-            c.src = "https://www.smartsuppchat.com/loader.js?";
-            s.parentNode.insertBefore(c, s);
-          })(document);
-      </script>
-      <!-- <noscript>Powered by <a href="https://www.smartsupp.com" target="_blank">Smartsupp</a></noscript> -->
-    </head>
-
     <!-- Sidebar Navigation (reverted to original style) -->
     <v-navigation-drawer
       v-model="drawer"
@@ -146,6 +121,7 @@
         </div>
       </v-container>
     </v-footer> -->
+    <ChatWoot/>
   </v-app>
 </template>
 
@@ -157,6 +133,7 @@ import PLoading from "~/components/other/pLoading.vue";
 import PSideBar from "~/components/other/pSideBar.vue";
 import wNotify from "~/components/other/wNotify.vue";
 import DashboardHeader from "~/components/layout/DashboardHeader.vue";
+import ChatWoot from "~/components/ChatWoot.vue";
 
 export default {
   components: {
@@ -166,6 +143,7 @@ export default {
     Popup,
     wNotify,
     DashboardHeader,
+    ChatWoot
   },
   data: () => ({
     drawer: true,

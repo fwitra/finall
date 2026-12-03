@@ -3,31 +3,6 @@
     <!-- Modern Attractive Header -->
     <PublicHeader @open-mobile-nav="drawer = true" />
 
-    <head>
-      <!-- Smartsupp Live Chat script -->
-      <script type="text/javascript">
-        var _smartsupp = _smartsupp || {};
-        _smartsupp.key = "b7c3ae029edd41deab0f669d417d403afff79216";
-        window.smartsupp ||
-          (function (d) {
-            var s,
-              c,
-              o = (smartsupp = function () {
-                o._.push(arguments);
-              });
-            o._ = [];
-            s = d.getElementsByTagName("script")[0];
-            c = d.createElement("script");
-            c.type = "text/javascript";
-            c.charset = "utf-8";
-            c.async = true;
-            c.src = "https://www.smartsuppchat.com/loader.js?";
-            s.parentNode.insertBefore(c, s);
-          })(document);
-      </script>
-      <!-- <noscript>Powered by <a href="https://www.smartsupp.com" target="_blank">Smartsupp</a></noscript> -->
-    </head>
-
     <!-- Mobile Navigation Drawer -->
     <!-- <v-navigation-drawer
       v-model="drawer"
@@ -215,6 +190,7 @@
 
     <!-- Modern Attractive Footer -->
     <PublicFooter @subscribe="handleSubscribe" />
+    <ChatWoot />
   </v-app>
 </template>
 
@@ -225,6 +201,7 @@ import Popup from "~/components/other/popup.vue";
 import PSideBar from "~/components/other/pSideBar.vue";
 import PublicHeader from "~/components/layout/PublicHeader.vue";
 import PublicFooter from "~/components/layout/PublicFooter.vue";
+import ChatWoot from "~/components/ChatWoot.vue";
 
 export default {
   components: {
@@ -233,6 +210,7 @@ export default {
     Popup,
     PublicHeader,
     PublicFooter,
+    ChatWoot,
   },
   data: () => ({
     tab: null,
