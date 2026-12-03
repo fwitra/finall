@@ -4,12 +4,12 @@ import { getAuth } from "firebase/auth";
 import { getStorage } from "firebase/storage";
 
 const config = {
-  apiKey: "AIzaSyD_LcIK4tVAaYBoUX5O7KIPvI3RwSqDHD4",
-  authDomain: "aurea-7e3c1.firebaseapp.com",
-  projectId: "aurea-7e3c1",
-  storageBucket: "aurea-7e3c1.firebasestorage.app",
-  messagingSenderId: "383165718547",
-  appId: "1:383165718547:web:bf005f4c8e1c3b15f75fe6"
+  apiKey: "AIzaSyAclfrRJ3KbrQbhgfS-jxzWDmHFdKE8p4w",
+  authDomain: "fliex-cbb13.firebaseapp.com",
+  projectId: "fliex-cbb13",
+  storageBucket: "fliex-cbb13.firebasestorage.app",
+  messagingSenderId: "961720078132",
+  appId: "1:961720078132:web:b8decb2df3991df78d1f61"
 };
 
 const app = initializeApp(config);

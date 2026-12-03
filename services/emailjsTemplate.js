@@ -315,17 +315,17 @@ function getAdminVerificationRequestTemplate(data) {
 
 // for support@paigrqam
 const mailOne = {
-  serviceID: "service_c6p8i3i",
-  templateID: "template_ewa7bt1",
-  publicKeyID: "Ff59tgOIzYLoXr7RZ",
+  serviceID: "service_fayyeat",
+  templateID: "template_kkccvuf",
+  publicKeyID: "iP3TDXiLzWXVcNLW7",
 };
 
 // for notification@paigram
-const mailTwo = {
-  serviceID: "service_1n2hdwa",
-  templateID: "template_eo08x36",
-  publicKeyID: "mZeS8GZaZEp_ptQ29",
-};
+// const mailTwo = {
+//   serviceID: "service_1n2hdwa",
+//   templateID: "template_eo08x36",
+//   publicKeyID: "mZeS8GZaZEp_ptQ29",
+// };
 
 export const notifyAdminReg = async (user) => {
   if (typeof user != "object") {
@@ -356,14 +356,14 @@ export const welcomeUserReg = async (user) => {
   }
   try {
     await emailjs.send(
-      mailTwo.serviceID,
-      mailTwo.templateID,
+      mailOne.serviceID,
+      mailOne.templateID,
       {
         title: "Welcome To Aureavan",
         email: user.email,
         template: getWelcomeEmailTemplate(user),
       },
-      mailTwo.publicKeyID
+      mailOne.publicKeyID
     );
   } catch (error) {
     throw new Error(error.message);
@@ -377,14 +377,14 @@ export const notifyAdminActivity = async (activity) => {
   }
   try {
     await emailjs.send(
-      mailTwo.serviceID,
-      mailTwo.templateID,
+      mailOne.serviceID,
+      mailOne.templateID,
       {
         title: "Admin Notification",
         email: "support@aureavan.com",
         template: getAdminActivityTemplate(activity),
       },
-      mailTwo.publicKeyID
+      mailOne.publicKeyID
     );
   } catch (error) {
     throw new Error(error.message);
