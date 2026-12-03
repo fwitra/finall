@@ -32,7 +32,7 @@
           Apply for an account in minutes
         </div>
         <div class="text-subtitle-1 gray--text font-weigh-light my-2">
-          Get your Aureavan Bank account today!
+          Get your Finallex account today!
         </div>
         <v-btn
           to="/register"
@@ -100,7 +100,7 @@ export default {
         name: "Rita Robert",
         occupation: "Financial analyst, Blossom.",
         description:
-          "Was actually contemplating on which platform to trade my bitcoin until my husband told me about Aureavan Bank. Simplicity of trading and on-time payouts cannot be over-emphasized.",
+          "Was actually contemplating on which platform to trade my bitcoin until my husband told me about Finallex. Simplicity of trading and on-time payouts cannot be over-emphasized.",
       },
     ],
     plans: [
@@ -226,14 +226,14 @@ export default {
           hid: "description",
           name: "description",
           content:
-            "Aureavan Bank is where you trade Bitcoin and other cryptocurrencies without having prior knowledge of computers. Just create a one-time account, fund and cashout weekly.",
+            "Finallex is where you trade Bitcoin and other cryptocurrencies without having prior knowledge of computers. Just create a one-time account, fund and cashout weekly.",
         },
 
         {
           hid: "og:description",
           property: "og:description",
           content:
-            "Aureavan Bank is where you trade Bitcoin and other cryptocurrencies without having prior knowledge of computers. Just create a one-time account, fund and cashout weekly.",
+            "Finallex is where you trade Bitcoin and other cryptocurrencies without having prior knowledge of computers. Just create a one-time account, fund and cashout weekly.",
         },
         {
           hid: "og:image",
@@ -253,7 +253,7 @@ export default {
         {
           hid: "og:title",
           property: "og:title",
-          content: "Aureavan Bank",
+          content: "Finallex",
         },
         {
           hid: "twitter:card",

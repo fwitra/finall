@@ -144,7 +144,7 @@ export default {
           hid: "description",
           name: "description",
           content:
-            " Aureavan Bank vision is to open the global markets for everyone to trade and invest in a simple and transparent way.",
+            " Finallex vision is to open the global markets for everyone to trade and invest in a simple and transparent way.",
         },
       ],
     };

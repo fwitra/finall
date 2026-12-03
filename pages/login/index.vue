@@ -12,12 +12,12 @@
               role="button"
               @click="goto('/')"
             >
-              <v-img src="/logo3.svg" contain alt="Aureavan Bank" />
+              <v-img src="/logo3.svg" contain alt="Finallex" />
             </v-avatar>
             <h1 class="auth-title mt-3">Welcome back</h1>
             <p class="auth-subtitle">
               Sign in to your
-              <span class="brand">Aureavan Bank</span> account
+              <span class="brand">Finallex</span> account
             </p>
           </div>
 
@@ -97,7 +97,7 @@
               </v-btn>
             </p>
             <p class="security-note">
-              <strong>Aureavan Bank</strong> will never ask for your online
+              <strong>Finallex</strong> will never ask for your online
               access or private details. Keep your security information private.
             </p>
           </div>

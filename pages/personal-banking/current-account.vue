@@ -56,7 +56,7 @@
             <div
               class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light"
             >
-              Aureavan Bank Current Accounts
+              Finallex Current Accounts
             </div>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
@@ -77,10 +77,10 @@
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
-              You'll have our free Aureavan Bank CheckCard which is also your
+              You'll have our free Finallex CheckCard which is also your
               ATM Card. Overdraft Privilege available after qualifying period.
               Open your Personal Checking Account with a minimum opening deposit
-              of $350 at Aureavan Bank center.
+              of $350 at Finallex center.
             </p>
           </v-col>
         </v-row>

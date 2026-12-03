@@ -16,7 +16,7 @@ export default {
    ** See https://nuxtjs.org/api/configuration-head
    */
   head: {
-    titleTemplate: "%s Aureavan Bank",
+    titleTemplate: "%s Finallex",
     meta: [
       { charset: "utf-8" },
       {
@@ -87,18 +87,18 @@ export default {
   pwa: {
     meta: {
       theme_color: "#2395ff",
-      ogTitle: "Aureavan Bank",
+      ogTitle: "Finallex",
       description:
-        "Affluence With innovative investment tools and a collaborative trading community, Aureavan Bank empowers millions of users in over 140 countries to trade and invest in a simple and transparent way.",
+        "Affluence With innovative investment tools and a collaborative trading community, Finallex empowers millions of users in over 140 countries to trade and invest in a simple and transparent way.",
       ogDescription:
-        "Affluence With innovative investment tools and a collaborative trading community, Aureavan Bank empowers millions of users in over 140 countries to trade and invest in a simple and transparent way.",
+        "Affluence With innovative investment tools and a collaborative trading community, Finallex empowers millions of users in over 140 countries to trade and invest in a simple and transparent way.",
       twitterCard: "summary_large_image",
     },
     manifest: {
-      name: "Aureavan Bank",
-      short_name: "Aureavan Bank",
+      name: "Finallex",
+      short_name: "Finallex",
       description:
-        "Affluence With innovative investment tools and a collaborative trading community, Aureavan Bank empowers millions of users in over 140 countries to trade and invest in a simple and transparent way.",
+        "Affluence With innovative investment tools and a collaborative trading community, Finallex empowers millions of users in over 140 countries to trade and invest in a simple and transparent way.",
     },
   },
   /*

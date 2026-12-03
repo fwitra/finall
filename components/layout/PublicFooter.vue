@@ -6,7 +6,7 @@
         <v-col cols="12" md="4" class="mb-6 mb-md-0">
           <div class="d-flex align-center mb-4">
             <v-img max-width="48" src="/Clogo.svg" class="mr-2" />
-            <span class="text-h5 font-weight-bold white--text">Aureavan</span>
+            <span class="text-h5 font-weight-bold white--text">Finallex</span>
           </div>
           <p class="text--lighten-2 mb-4" style="line-height: 1.6; color: rgba(255,255,255,0.7);">
             A global financial institution delivering innovative banking solutions to individuals, businesses, and communities worldwide.
@@ -60,7 +60,7 @@
       <v-divider class="my-6" style="border-color: rgba(255,255,255,0.1)" />
 
       <div class="d-flex flex-column flex-sm-row justify-space-between align-center text-caption" style="color: rgba(255,255,255,0.5)">
-        <div>© {{ currentYear }} Aureavan Bank. All rights reserved.</div>
+        <div>© {{ currentYear }} Finallex. All rights reserved.</div>
         <div class="mt-2 mt-sm-0">
           <span class="mr-4">Privacy Policy</span>
           <span>Terms of Service</span>

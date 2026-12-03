@@ -35,7 +35,7 @@
                   <p
                     class="text-subtitle-2 text-md-subtitle-1 font-weight-light"
                   >
-                    As a Aureavan Bank Private customer, your Relationship
+                    As a Finallex Private customer, your Relationship
                     Manager <br class="hidden-sm-and-down" />
                     will work with you to provide insurance solutions that meet
                     your needs.
@@ -58,7 +58,7 @@
             <div
               class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light"
             >
-              Aureavan Bank Insurance
+              Finallex Insurance
             </div>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light dark--text"
@@ -69,7 +69,7 @@
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text mt-4"
             >
-              As a Aureavan Bank Private customer, your Relationship Manager
+              As a Finallex Private customer, your Relationship Manager
               will work with you to provide insurance solutions that meet your
               needs. Whether you are looking for protection for your life and
               lifestyle, your home and contents or your car, we can help create
@@ -79,7 +79,7 @@
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
-              Superior home insurance Aureavan Bank Private gives you access to
+              Superior home insurance Finallex Private gives you access to
               a market leading home insurance service. This excellent service
               comes with home emergency cover as standard, complimentary 24-hour
               personal security support and advice on everything from safety
@@ -125,7 +125,7 @@ export default {
         {
           hid: "description",
           name: "description",
-          content: `As a Aureavan Bank Private customer, your Relationship Manager will work with you to provide insurance solutions that meet your needs.`,
+          content: `As a Finallex Private customer, your Relationship Manager will work with you to provide insurance solutions that meet your needs.`,
         },
       ],
       script: [

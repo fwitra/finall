@@ -20,7 +20,7 @@
         >
           <v-img max-width="42" src="/Clogo.svg" />
           <span class="ml-2 text-h6 font-weight-bold primary--text d-none d-sm-inline">
-            Aureavan
+            Finallex
           </span>
         </v-btn>
 

@@ -59,7 +59,7 @@ export default {
 
         title: "Personal Loan",
         description:
-          "Aureavan Bank makes installment loans at all of our full-service Bank locations, with friendly, helpful loan officers.",
+          "Finallex makes installment loans at all of our full-service Bank locations, with friendly, helpful loan officers.",
       },
       {
         delay: 600,

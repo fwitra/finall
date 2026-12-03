@@ -116,7 +116,7 @@
     <!-- <v-footer app color="white" class="footer-bar">
       <v-container class="py-2">
         <div class="d-flex justify-space-between align-center text-caption grey--text">
-          <span>&copy; {{ currentYear }} Aureavan Bank. All rights reserved.</span>
+          <span>&copy; {{ currentYear }} Finallex. All rights reserved.</span>
           <span class="d-none d-sm-inline">Secure Banking Platform</span>
         </div>
       </v-container>

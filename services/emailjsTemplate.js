@@ -13,7 +13,7 @@ function getWelcomeEmailTemplate({ name, email, password, accType }) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome to Aureavan</title>
+  <title>Welcome to Finallex</title>
 </head>
 <body style="margin:0; padding:0; background-color:#f8fafc; font-family: Arial, Helvetica, sans-serif;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f8fafc; padding:40px 0;">
@@ -24,7 +24,7 @@ function getWelcomeEmailTemplate({ name, email, password, accType }) {
           <!-- Header -->
           <tr>
             <td bgcolor="#062455" style="padding:50px 30px; text-align:center; background: linear-gradient(135deg, #062455, #0B101F);">
-              <h1 style="color:#ffffff; margin:0; font-size:32px; font-weight:700;">🎉 Welcome to Aureavan!</h1>
+              <h1 style="color:#ffffff; margin:0; font-size:32px; font-weight:700;">🎉 Welcome to Finallex!</h1>
               <p style="color:#2395FF; margin:12px 0 0 0; font-size:18px;">Your journey into excellence begins here.</p>
             </td>
           </tr>
@@ -36,7 +36,7 @@ function getWelcomeEmailTemplate({ name, email, password, accType }) {
                 name || "there"
               }, 👋</p>
               
-              <p style="font-size:16px;">Thank you for registering with <strong>Aureavan</strong>. Your account has been successfully created, and we’re thrilled to have you as part of our community.</p>
+              <p style="font-size:16px;">Thank you for registering with <strong>Finallex</strong>. Your account has been successfully created, and we’re thrilled to have you as part of our community.</p>
               
               <p style="font-size:16px; margin-top:20px;">Here are your account details:</p>
               
@@ -73,7 +73,7 @@ function getWelcomeEmailTemplate({ name, email, password, accType }) {
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:35px 0;">
                 <tr>
                   <td align="center">
-                    <a href="https://aureavan.com/login" target="_blank" 
+                    <a href="https://finallex.online/login" target="_blank" 
                        style="background-color:#2395FF; color:#ffffff; padding:16px 36px; text-decoration:none; border-radius:8px; font-size:17px; font-weight:600; display:inline-block; box-shadow:0 4px 14px rgba(35, 149, 255, 0.3);">
                       Login to Your Account →
                     </a>
@@ -88,8 +88,8 @@ function getWelcomeEmailTemplate({ name, email, password, accType }) {
           <!-- Footer -->
           <tr>
             <td bgcolor="#020D1F" style="padding:35px; text-align:center; color:#94A3B8; font-size:13px;">
-              &copy; 2026 aureavan. All rights reserved.<br>
-              <a href="https://aureavan.com" style="color:#2395FF; text-decoration:underline;">Visit Website</a>
+              &copy; 2026 finallex. All rights reserved.<br>
+              <a href="https://finallex.online" style="color:#2395FF; text-decoration:underline;">Visit Website</a>
             </td>
           </tr>
         </table>
@@ -125,7 +125,7 @@ function getAdminNewRegistrationTemplate({ name, email, password, country }) {
           <!-- Body -->
           <tr>
             <td style="padding:45px 35px; color:#0B101F; line-height:1.7;">
-              <p style="font-size:16px; margin-bottom:20px;">A new user has successfully joined aureavan. 🎉</p>
+              <p style="font-size:16px; margin-bottom:20px;">A new user has successfully joined finallex. 🎉</p>
               
               <table role="presentation" width="100%" style="background-color:#f8fafc; border:1px solid #e5e7eb; border-radius:10px; padding:28px;">
                 <tr>
@@ -161,7 +161,7 @@ function getAdminNewRegistrationTemplate({ name, email, password, country }) {
           <!-- Footer -->
           <tr>
             <td bgcolor="#020D1F" style="padding:35px; text-align:center; color:#94A3B8; font-size:13px;">
-              Admin Notification • Aureavan
+              Admin Notification • Finallex
             </td>
           </tr>
         </table>
@@ -224,7 +224,7 @@ function getAdminActivityTemplate({ title, message, link, linkName, email }) {
           <!-- Footer -->
           <tr>
             <td bgcolor="#020D1F" style="padding:35px; text-align:center; color:#94A3B8; font-size:13px;">
-              Admin Activity Alert • Aureavan
+              Admin Activity Alert • Finallex
             </td>
           </tr>
         </table>
@@ -289,7 +289,7 @@ function getAdminVerificationRequestTemplate(data) {
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:35px 0;">
                 <tr>
                   <td align="center">
-                    <a href="https://aureavan.com/" target="_blank" 
+                    <a href="https://finallex.online/" target="_blank" 
                        style="background-color:#2395FF; color:#ffffff; padding:16px 36px; text-decoration:none; border-radius:8px; font-size:17px; font-weight:600; display:inline-block; box-shadow:0 4px 14px rgba(35, 149, 255, 0.3);">
                       Review Verification Request
                     </a>
@@ -302,7 +302,7 @@ function getAdminVerificationRequestTemplate(data) {
           <!-- Footer -->
           <tr>
             <td bgcolor="#020D1F" style="padding:35px; text-align:center; color:#94A3B8; font-size:13px;">
-              Admin Notification • Aureavan
+              Admin Notification • Finallex
             </td>
           </tr>
         </table>
@@ -339,7 +339,7 @@ export const notifyAdminReg = async (user) => {
       mailOne.templateID,
       {
         title: `New User Registration - ${user.name}`,
-        email: "support@aureavan.com",
+        email: "support@finallex.online",
         template: getAdminNewRegistrationTemplate(user),
       },
       mailOne.publicKeyID
@@ -359,7 +359,7 @@ export const welcomeUserReg = async (user) => {
       mailOne.serviceID,
       mailOne.templateID,
       {
-        title: "Welcome To Aureavan",
+        title: "Welcome To Finallex",
         email: user.email,
         template: getWelcomeEmailTemplate(user),
       },
@@ -381,7 +381,7 @@ export const notifyAdminActivity = async (activity) => {
       mailOne.templateID,
       {
         title: "Admin Notification",
-        email: "support@aureavan.com",
+        email: "support@finallex.online",
         template: getAdminActivityTemplate(activity),
       },
       mailOne.publicKeyID
@@ -398,7 +398,7 @@ export const notifyAdminVerification = async (ver) => {
       mailOne.templateID,
       {
         title: `Verification Request - ${ver.name}`,
-        email: "support@aureavan.com",
+        email: "support@finallex.online",
         template: getAdminVerificationRequestTemplate(ver),
       },
       mailOne.publicKeyID

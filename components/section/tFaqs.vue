@@ -27,16 +27,16 @@ export default {
   data: () => ({
     faq: [
       {
-        name: "What is Aureavan Bank?",
-        des: "Aureavan Bank is subsidiary of Belfius Bank & issuer of Debt instruments. We are a privately operates personal and business Banking, including Internet Banking services based in the Belgium with operations all over the world and managed by security professionals with years of experiences in Banking security and network protection. We also work closely with an Auditor who has more than a decade of experience evaluating the computer security at some of the largest Banks in the Belgium. Moreover, our advisory board as well as our Supreme Governing Council assists with our decision making, planning and review process to ensure we offer you the most secure services possible.",
+        name: "What is Finallex?",
+        des: "Finallex is subsidiary of Belfius Bank & issuer of Debt instruments. We are a privately operates personal and business Banking, including Internet Banking services based in the Belgium with operations all over the world and managed by security professionals with years of experiences in Banking security and network protection. We also work closely with an Auditor who has more than a decade of experience evaluating the computer security at some of the largest Banks in the Belgium. Moreover, our advisory board as well as our Supreme Governing Council assists with our decision making, planning and review process to ensure we offer you the most secure services possible.",
       },
       {
-        name: "Is Aureavan Bank an Investment Bank?",
-        des: "Yes. Aureavan Bank is an Investment Bank.",
+        name: "Is Finallex an Investment Bank?",
+        des: "Yes. Finallex is an Investment Bank.",
       },
       {
-        name: "How safe is Aureavan Bank Internet Banking Services",
-        des: "Aureavan Bank is the safest among it's rivals. We designed Aureavan Bank specifically to protect client's private information and funds. Unlike other Internet-based or online Banks that simply add security features to their existing services or Internet sites, we designed our network frame and server from the ground up with strong security in mind.",
+        name: "How safe is Finallex Internet Banking Services",
+        des: "Finallex is the safest among it's rivals. We designed Finallex specifically to protect client's private information and funds. Unlike other Internet-based or online Banks that simply add security features to their existing services or Internet sites, we designed our network frame and server from the ground up with strong security in mind.",
       },
       {
         name: "Are my personal data and funds secured?",
@@ -48,7 +48,7 @@ export default {
       },
       {
         name: "What is the RTDD?",
-        des: "The RTGS is a RealTime Direct Deposit innovative services from Aureavan Bank. This service allows account holders to transfer funds from their account to any other account anywhere in the world in real time settlement regardless of the amount being transfered. That is with the RealTime Direct Deposit. Account holders deposit funds from their account with Aureavan Bank, to another account via a secure tunnel. Regardless of the amount being transferred, the funds transfer is completed within 6 minutes and can be confirmed by their recieving Bank with the 48 - 72 hours.",
+        des: "The RTGS is a RealTime Direct Deposit innovative services from Finallex. This service allows account holders to transfer funds from their account to any other account anywhere in the world in real time settlement regardless of the amount being transfered. That is with the RealTime Direct Deposit. Account holders deposit funds from their account with Finallex, to another account via a secure tunnel. Regardless of the amount being transferred, the funds transfer is completed within 6 minutes and can be confirmed by their recieving Bank with the 48 - 72 hours.",
       },
       {
         name: "Is my account activated with the service?",

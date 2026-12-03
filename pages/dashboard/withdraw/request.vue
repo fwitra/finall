@@ -215,10 +215,10 @@
                   <v-btn
                     color="secondary"
                     text
-                    href="mailto:support@aureavan.com"
+                    href="mailto:support@finallex.online"
                     class="px-0 text-lowercase"
                   >
-                    support@aureavan.com
+                    support@finallex.online
                   </v-btn>
                   to get your <strong>I.M.S Code, charges may apply</strong>
                 </v-col>

@@ -82,7 +82,7 @@ export default {
         name: " Adele Lucy",
         occupation: " Courier",
         description:
-          "For more than two decades I've been banking with Aureavan Bank. To me the customer service is top notch you know.",
+          "For more than two decades I've been banking with Finallex. To me the customer service is top notch you know.",
       },
       {
         delay: 600,
@@ -90,7 +90,7 @@ export default {
         name: "John Smith",
         occupation: "Event Planner",
         description:
-          "One thing very outstanding about Aureavan Bank is the loan programm. For once I paid back a loan without being under pressure.",
+          "One thing very outstanding about Finallex is the loan programm. For once I paid back a loan without being under pressure.",
       },
     ],
   }),

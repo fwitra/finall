@@ -37,7 +37,7 @@
                   >
                     We take pride in helping families with affordable solutions
                     to their money needs. <br class="hidden-sm-and-down" />
-                    Contact your nearest Aureavan Bank Branches.
+                    Contact your nearest Finallex Branches.
                   </p>
                   <!-- <v-btn
                     tile
@@ -57,12 +57,12 @@
             <div
               class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light"
             >
-              Aureavan Bank Personal Loan
+              Finallex Personal Loan
             </div>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
-              Aureavan Bank makes installment loans at all of our full-service
+              Finallex makes installment loans at all of our full-service
               Bank locations, with friendly, helpful loan officers.
             </p>
             <p
@@ -93,7 +93,7 @@
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
               For important needs in life that requires a Personal Loan, see
-              your Aureavan Bank loan officer right away. If you do not already
+              your Finallex loan officer right away. If you do not already
               have a loan officer, we will be happy to introduce you to the
               right Banker. We also make Personal Loans secured by stocks,
               certificates of deposit, or other personal assets.
@@ -102,7 +102,7 @@
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
               We take pride in helping families with affordable solutions to
-              their money needs. Contact your nearest Aureavan Bank Branches.
+              their money needs. Contact your nearest Finallex Branches.
             </p>
           </v-col>
         </v-row>
@@ -132,7 +132,7 @@ export default {
           hid: "description",
           name: "description",
           content:
-            "We take pride in helping families with affordable solutions to their money needs. Contact your nearest Aureavan Bank Branches.",
+            "We take pride in helping families with affordable solutions to their money needs. Contact your nearest Finallex Branches.",
         },
       ],
       script: [

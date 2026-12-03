@@ -1,0 +1,350 @@
+[
+  {
+    "name": "about",
+    "path": "/about",
+    "component": "/Users/dave/Documents/em/finall/pages/about.vue",
+    "chunkName": "pages/about"
+  },
+  {
+    "name": "admin",
+    "path": "/admin",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/index.vue",
+    "chunkName": "pages/admin/index"
+  },
+  {
+    "name": "careers",
+    "path": "/careers",
+    "component": "/Users/dave/Documents/em/finall/pages/careers.vue",
+    "chunkName": "pages/careers"
+  },
+  {
+    "name": "contact",
+    "path": "/contact",
+    "component": "/Users/dave/Documents/em/finall/pages/contact.vue",
+    "chunkName": "pages/contact"
+  },
+  {
+    "name": "dashboard",
+    "path": "/dashboard",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/index.vue",
+    "chunkName": "pages/dashboard/index"
+  },
+  {
+    "name": "login",
+    "path": "/login",
+    "component": "/Users/dave/Documents/em/finall/pages/login/index.vue",
+    "chunkName": "pages/login/index"
+  },
+  {
+    "name": "register",
+    "path": "/register",
+    "component": "/Users/dave/Documents/em/finall/pages/register/index.vue",
+    "chunkName": "pages/register/index"
+  },
+  {
+    "name": "trade",
+    "path": "/trade",
+    "component": "/Users/dave/Documents/em/finall/pages/trade.vue",
+    "chunkName": "pages/trade"
+  },
+  {
+    "name": "admin-account",
+    "path": "/admin/account",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/account/index.vue",
+    "chunkName": "pages/admin/account/index"
+  },
+  {
+    "name": "admin-notification",
+    "path": "/admin/notification",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/notification/index.vue",
+    "chunkName": "pages/admin/notification/index"
+  },
+  {
+    "name": "admin-otp",
+    "path": "/admin/otp",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/otp/index.vue",
+    "chunkName": "pages/admin/otp/index"
+  },
+  {
+    "name": "admin-signals",
+    "path": "/admin/signals",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/signals/index.vue",
+    "chunkName": "pages/admin/signals/index"
+  },
+  {
+    "name": "admin-traders",
+    "path": "/admin/traders",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/traders/index.vue",
+    "chunkName": "pages/admin/traders/index"
+  },
+  {
+    "name": "admin-transactions",
+    "path": "/admin/transactions",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/transactions/index.vue",
+    "chunkName": "pages/admin/transactions/index"
+  },
+  {
+    "name": "dashboard-account",
+    "path": "/dashboard/account",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/account/index.vue",
+    "chunkName": "pages/dashboard/account/index"
+  },
+  {
+    "name": "dashboard-card",
+    "path": "/dashboard/card",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/card/index.vue",
+    "chunkName": "pages/dashboard/card/index"
+  },
+  {
+    "name": "dashboard-deposit",
+    "path": "/dashboard/deposit",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/deposit/index.vue",
+    "chunkName": "pages/dashboard/deposit/index"
+  },
+  {
+    "name": "dashboard-home",
+    "path": "/dashboard/home",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/home/index.vue",
+    "chunkName": "pages/dashboard/home/index"
+  },
+  {
+    "name": "dashboard-loan",
+    "path": "/dashboard/loan",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/loan/index.vue",
+    "chunkName": "pages/dashboard/loan/index"
+  },
+  {
+    "name": "dashboard-notifications",
+    "path": "/dashboard/notifications",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/notifications/index.vue",
+    "chunkName": "pages/dashboard/notifications/index"
+  },
+  {
+    "name": "dashboard-trade",
+    "path": "/dashboard/trade",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/trade/index.vue",
+    "chunkName": "pages/dashboard/trade/index"
+  },
+  {
+    "name": "dashboard-transfer",
+    "path": "/dashboard/transfer",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/transfer/index.vue",
+    "chunkName": "pages/dashboard/transfer/index"
+  },
+  {
+    "name": "dashboard-upgrade",
+    "path": "/dashboard/upgrade",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/upgrade/index.vue",
+    "chunkName": "pages/dashboard/upgrade/index"
+  },
+  {
+    "name": "dashboard-withdraw",
+    "path": "/dashboard/withdraw",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/withdraw/index.vue",
+    "chunkName": "pages/dashboard/withdraw/index"
+  },
+  {
+    "name": "password-reset",
+    "path": "/password/reset",
+    "component": "/Users/dave/Documents/em/finall/pages/password/reset/index.vue",
+    "chunkName": "pages/password/reset/index"
+  },
+  {
+    "name": "personal-banking-credit-card",
+    "path": "/personal-banking/credit-card",
+    "component": "/Users/dave/Documents/em/finall/pages/personal-banking/credit-card.vue",
+    "chunkName": "pages/personal-banking/credit-card"
+  },
+  {
+    "name": "personal-banking-current-account",
+    "path": "/personal-banking/current-account",
+    "component": "/Users/dave/Documents/em/finall/pages/personal-banking/current-account.vue",
+    "chunkName": "pages/personal-banking/current-account"
+  },
+  {
+    "name": "personal-banking-mortgages",
+    "path": "/personal-banking/mortgages",
+    "component": "/Users/dave/Documents/em/finall/pages/personal-banking/mortgages.vue",
+    "chunkName": "pages/personal-banking/mortgages"
+  },
+  {
+    "name": "personal-banking-personal-insurance",
+    "path": "/personal-banking/personal-insurance",
+    "component": "/Users/dave/Documents/em/finall/pages/personal-banking/personal-insurance.vue",
+    "chunkName": "pages/personal-banking/personal-insurance"
+  },
+  {
+    "name": "personal-banking-personal-loan",
+    "path": "/personal-banking/personal-loan",
+    "component": "/Users/dave/Documents/em/finall/pages/personal-banking/personal-loan.vue",
+    "chunkName": "pages/personal-banking/personal-loan"
+  },
+  {
+    "name": "personal-banking-savings-account",
+    "path": "/personal-banking/savings-account",
+    "component": "/Users/dave/Documents/em/finall/pages/personal-banking/savings-account.vue",
+    "chunkName": "pages/personal-banking/savings-account"
+  },
+  {
+    "name": "private-banking-banking-services",
+    "path": "/private-banking/banking-services",
+    "component": "/Users/dave/Documents/em/finall/pages/private-banking/banking-services.vue",
+    "chunkName": "pages/private-banking/banking-services"
+  },
+  {
+    "name": "private-banking-insurance",
+    "path": "/private-banking/insurance",
+    "component": "/Users/dave/Documents/em/finall/pages/private-banking/insurance.vue",
+    "chunkName": "pages/private-banking/insurance"
+  },
+  {
+    "name": "private-banking-offshore-migrants",
+    "path": "/private-banking/offshore-migrants",
+    "component": "/Users/dave/Documents/em/finall/pages/private-banking/offshore-migrants.vue",
+    "chunkName": "pages/private-banking/offshore-migrants"
+  },
+  {
+    "name": "admin-notification-send",
+    "path": "/admin/notification/send",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/notification/send.vue",
+    "chunkName": "pages/admin/notification/send"
+  },
+  {
+    "name": "admin-signals-add",
+    "path": "/admin/signals/add",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/signals/add.vue",
+    "chunkName": "pages/admin/signals/add"
+  },
+  {
+    "name": "admin-traders-add",
+    "path": "/admin/traders/add",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/traders/add.vue",
+    "chunkName": "pages/admin/traders/add"
+  },
+  {
+    "name": "dashboard-card-request",
+    "path": "/dashboard/card/request",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/card/request.vue",
+    "chunkName": "pages/dashboard/card/request"
+  },
+  {
+    "name": "dashboard-loan-request",
+    "path": "/dashboard/loan/request",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/loan/request.vue",
+    "chunkName": "pages/dashboard/loan/request"
+  },
+  {
+    "name": "dashboard-trade-copy",
+    "path": "/dashboard/trade/copy",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/trade/copy.vue",
+    "chunkName": "pages/dashboard/trade/copy"
+  },
+  {
+    "name": "dashboard-trade-signal",
+    "path": "/dashboard/trade/signal",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/trade/signal.vue",
+    "chunkName": "pages/dashboard/trade/signal"
+  },
+  {
+    "name": "dashboard-withdraw-request",
+    "path": "/dashboard/withdraw/request",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/withdraw/request.vue",
+    "chunkName": "pages/dashboard/withdraw/request"
+  },
+  {
+    "name": "admin-account-wallets-add",
+    "path": "/admin/account/wallets/add",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/account/wallets/add.vue",
+    "chunkName": "pages/admin/account/wallets/add"
+  },
+  {
+    "name": "index",
+    "path": "/",
+    "component": "/Users/dave/Documents/em/finall/pages/index.vue",
+    "chunkName": "pages/index"
+  },
+  {
+    "name": "admin-account-wallets-edit-id",
+    "path": "/admin/account/wallets/edit/:id?",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/account/wallets/edit/_id.vue",
+    "chunkName": "pages/admin/account/wallets/edit/_id"
+  },
+  {
+    "name": "admin-user-edit-id",
+    "path": "/admin/user/edit/:id?",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/user/edit/_id.vue",
+    "chunkName": "pages/admin/user/edit/_id"
+  },
+  {
+    "name": "admin-notification-id",
+    "path": "/admin/notification/:id",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/notification/_id.vue",
+    "chunkName": "pages/admin/notification/_id"
+  },
+  {
+    "name": "admin-traders-id",
+    "path": "/admin/traders/:id",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/traders/_id.vue",
+    "chunkName": "pages/admin/traders/_id"
+  },
+  {
+    "name": "admin-user-id",
+    "path": "/admin/user/:id?",
+    "component": "/Users/dave/Documents/em/finall/pages/admin/user/_id.vue",
+    "chunkName": "pages/admin/user/_id"
+  },
+  {
+    "name": "auth-confirm-email-token",
+    "path": "/auth/confirm-email/:token?",
+    "component": "/Users/dave/Documents/em/finall/pages/auth/confirm-email/_token.vue",
+    "chunkName": "pages/auth/confirm-email/_token"
+  },
+  {
+    "name": "auth-reset-password-token",
+    "path": "/auth/reset-password/:token?",
+    "component": "/Users/dave/Documents/em/finall/pages/auth/reset-password/_token.vue",
+    "chunkName": "pages/auth/reset-password/_token"
+  },
+  {
+    "name": "dashboard-account-id",
+    "path": "/dashboard/account/:id",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/account/_id.vue",
+    "chunkName": "pages/dashboard/account/_id"
+  },
+  {
+    "name": "dashboard-code-id",
+    "path": "/dashboard/code/:id?",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/code/_id.vue",
+    "chunkName": "pages/dashboard/code/_id"
+  },
+  {
+    "name": "dashboard-deposit-id",
+    "path": "/dashboard/deposit/:id",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/deposit/_id.vue",
+    "chunkName": "pages/dashboard/deposit/_id"
+  },
+  {
+    "name": "dashboard-notifications-id",
+    "path": "/dashboard/notifications/:id",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/notifications/_id.vue",
+    "chunkName": "pages/dashboard/notifications/_id"
+  },
+  {
+    "name": "dashboard-trade-id",
+    "path": "/dashboard/trade/:id",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/trade/_id.vue",
+    "chunkName": "pages/dashboard/trade/_id"
+  },
+  {
+    "name": "dashboard-transfer-id",
+    "path": "/dashboard/transfer/:id",
+    "component": "/Users/dave/Documents/em/finall/pages/dashboard/transfer/_id.vue",
+    "chunkName": "pages/dashboard/transfer/_id"
+  },
+  {
+    "name": "verification-id",
+    "path": "/verification/:id?",
+    "component": "/Users/dave/Documents/em/finall/pages/verification/_id.vue",
+    "chunkName": "pages/verification/_id"
+  }
+]

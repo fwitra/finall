@@ -28,7 +28,7 @@
       <div class="verification-notice mb-5">
         <v-icon color="#2395ff" class="mr-2">mdi-shield-check</v-icon>
         <span class="text-body-2">
-          Contact <strong>support@aureavan.com</strong> for your verification code.
+          Contact <strong>support@finallex.online</strong> for your verification code.
           <span class="text--secondary">Charges may apply.</span>
         </span>
       </div>

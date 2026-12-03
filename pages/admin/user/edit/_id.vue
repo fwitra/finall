@@ -93,7 +93,7 @@
                   <v-select
                     :disabled="user && user.block"
                     v-model="from"
-                    :items="['Aureavan Bank', 'Other Bank']"
+                    :items="['Finallex', 'Other Bank']"
                     type="number"
                     name="type"
                     filled
@@ -208,7 +208,7 @@
                       'Checking Account',
                       'Savings Account',
                       'Fixed Deposit',
-                      'Premium Aureavan Account',
+                      'Premium Finallex Account',
                     ]"
                     type="number"
                     name="type"
@@ -314,7 +314,7 @@ export default {
     advance: false,
     other: false,
 
-    from: "Aureavan Bank",
+    from: "Finallex",
     sendersBank: "",
     sendersName: "",
 
@@ -466,7 +466,7 @@ export default {
         console.log(this.user);
         const userID = this.$route.params.id;
         const Bank =
-          this.from === "Aureavan Bank" ? "Aureavan Bank" : this.sendersBank;
+          this.from === "Finallex" ? "Finallex" : this.sendersBank;
 
         let payload = {
           user: this.user,
@@ -474,7 +474,7 @@ export default {
           sendersName: this.sendersName,
 
           beneficiary: {
-            Bank: "Aureavan Bank",
+            Bank: "Finallex",
             accName: this.user && this.user.name,
             accNumber: this.user && this.user.account.accNumber,
           },

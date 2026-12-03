@@ -1,0 +1,11 @@
+{
+  "name": "Finallex",
+  "short_name": "Finallex",
+  "description": "Affluence With innovative investment tools and a collaborative trading community, Finallex empowers millions of users in over 140 countries to trade and invest in a simple and transparent way.",
+  "icons": [],
+  "start_url": "/?standalone=true",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2395ff",
+  "lang": "en"
+}

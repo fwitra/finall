@@ -12,12 +12,12 @@
               role="button"
               @click="goto('/')"
             >
-              <v-img src="/logo3.svg" contain alt="Aureavan Bank" />
+              <v-img src="/logo3.svg" contain alt="Finallex" />
             </v-avatar>
             <h1 class="auth-title mt-3">Create Account</h1>
             <p class="auth-subtitle">
               Open an account with
-              <span class="brand">Aureavan Bank</span>
+              <span class="brand">Finallex</span>
             </p>
           </div>
 
@@ -258,7 +258,7 @@
               </v-btn>
             </p>
             <p class="security-note">
-              <strong>Aureavan Bank</strong> will never ask for your online
+              <strong>Finallex</strong> will never ask for your online
               access or private details. Keep your security information private.
             </p>
           </div>
@@ -298,7 +298,7 @@ export default {
       'Checking Account',
       'Savings Account',
       'Fixed Deposit',
-      'Premium Aureavan Account',
+      'Premium Finallex Account',
     ],
   }),
 

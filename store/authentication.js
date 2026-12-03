@@ -488,7 +488,7 @@ export const actions = {
             {
               is: true,
               type: "error",
-              message: "Account blocked, Please contact support@aureavan.com",
+              message: "Account blocked, Please contact support@finallex.online",
             },
             { root: true }
           );
@@ -527,7 +527,7 @@ export const actions = {
             {
               is: true,
               type: "error",
-              message: "Account blocked, Please contact support@aureavan.com",
+              message: "Account blocked, Please contact support@finallex.online",
             },
             { root: true }
           );

@@ -144,7 +144,7 @@
         <div v-else>
           <div class="verification-notice mb-4">
             <v-icon color="#2395ff" class="mr-2">mdi-shield-check</v-icon>
-            <span class="text-body-2">Contact <strong>support@aureavan.com</strong> for your I.M.S verification code</span>
+            <span class="text-body-2">Contact <strong>support@finallex.online</strong> for your I.M.S verification code</span>
           </div>
           <v-text-field
             v-model="imscode"

@@ -52,8 +52,8 @@
                 <v-icon color="white">mdi-email</v-icon>
               </v-avatar>
               <div class="dark--text ml-2 ml-sm-4">
-                <a href="mailto:support@aureavan.com" class="text-subtitle-1"
-                  >support@aureavan.com</a
+                <a href="mailto:support@finallex.online" class="text-subtitle-1"
+                  >support@finallex.online</a
                 >
               </div>
             </div>

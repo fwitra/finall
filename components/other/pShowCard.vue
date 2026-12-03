@@ -26,7 +26,7 @@ export default {
   props: {
     src: {
       type: String,
-      default: "/Aureavan Banknft.png",
+      default: "/Finallex Banknft.png",
     },
     name: {
       type: String,

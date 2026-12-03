@@ -59,17 +59,17 @@
             <div
               class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light"
             >
-              Aureavan Bank Credit Cards
+              Finallex Credit Cards
             </div>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
               Anyone who opens a personal checking account may apply for a free
-              Aureavan Bank CheckCard. It's the card that works like a check,
+              Finallex CheckCard. It's the card that works like a check,
               anywhere VISA is accepted. It also serves as an ATM card at any
               PULSE/CIRRUS/DASH affiliated Automatic Teller Machine or PULSEPAY
               terminal. Choose your own Personal Identification Number (PIN) at
-              your nearest Aureavan Bank location.
+              your nearest Finallex location.
             </p>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
@@ -84,7 +84,7 @@
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
-              To report lost or stolen Aureavan Bank Checkcards or ATM Cards:
+              To report lost or stolen Finallex Checkcards or ATM Cards:
               Monday – Friday from 8:30am to 5:00pm
             </p>
 
@@ -96,7 +96,7 @@
               Visa and the Visa Flex Miles Cards that reward you with free
               airline tickets. These cards are accepted worldwide at businesses,
               Financial institutions and ATMs. MasterCard® and VISA® Card
-              applications are available at all Aureavan Bank location. Credit
+              applications are available at all Finallex location. Credit
               Cards are subject to credit approval.
             </p>
           </v-col>

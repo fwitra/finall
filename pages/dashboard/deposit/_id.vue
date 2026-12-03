@@ -154,8 +154,8 @@
           block
           color="warning"
           class="ma-0 text-lowercase text-subtitle-2 text-sm-h6"
-          href="mailto:support@aureavan.com"
-          >support@aureavan.com</v-btn
+          href="mailto:support@finallex.online"
+          >support@finallex.online</v-btn
         >
       </v-card-text>
     </v-card>

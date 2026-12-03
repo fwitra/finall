@@ -16,7 +16,7 @@ export function getTransactionEmailHTML(payload, docRefId) {
       <tr>
         <td style="padding: 40px 40px 20px; text-align: center; background-color: #1a6bcc; border-bottom: 4px solid #2395ff;">
          
-          <h1 style="margin: 0; font-size: 28px; font-weight: bold; color: #ffffff;">Aureavan</h1>
+          <h1 style="margin: 0; font-size: 28px; font-weight: bold; color: #ffffff;">Finallex</h1>
           <p style="margin: 10px 0 0; font-size: 16px; color: #e6e6e6;">Congratulations on Your Successful Transaction!</p>
         </td>
       </tr>
@@ -104,7 +104,7 @@ export function getTransactionEmailHTML(payload, docRefId) {
         <td style="padding: 30px 40px; background-color: #f8f9fa; border-top: 1px solid #e0e0e0;">
         
           <p style="margin: 0; font-size: 14px; color: #666666;">
-            Contact us at <a href="mailto:support.aureavan.com" style="color: #1a6bcc; text-decoration: none; font-weight: bold;">support@aureavan.com</a> for more enquires.
+            Contact us at <a href="mailto:support.finallex.online" style="color: #1a6bcc; text-decoration: none; font-weight: bold;">support@finallex.online</a> for more enquires.
           </p>
         </td>
       </tr>
@@ -112,7 +112,7 @@ export function getTransactionEmailHTML(payload, docRefId) {
       <tr>
         <td style="padding: 30px 40px; text-align: center; background-color: #1a6bcc; color: #ffffff;">
           <p style="margin: 0 0 10px; font-size: 14px;">Thank you for Banking with us!</p>
-          <p style="margin: 0 0 5px; font-size: 12px;">© 2025 Aureavan Bank. All rights reserved.</p>
+          <p style="margin: 0 0 5px; font-size: 12px;">© 2025 Finallex. All rights reserved.</p>
          
          
         </td>

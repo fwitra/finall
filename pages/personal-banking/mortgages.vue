@@ -58,14 +58,14 @@
             <div
               class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light"
             >
-              Aureavan Bank Mortgages
+              Finallex Mortgages
             </div>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
             >
               The more you know, the easier it is Owning a house is everyone’s
               dream, doing so through a hassle-free process is an icing on the
-              cake. This is what Aureavan Bank stands to offer - making the
+              cake. This is what Finallex stands to offer - making the
               dream of owing your own home a reality!
             </p>
             <p

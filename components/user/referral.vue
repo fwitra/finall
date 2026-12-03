@@ -27,11 +27,11 @@
         color="secondary"
         class="text--truncate secondary--text"
       >
-        https://aureavan.com/register?ref={{ user && user.referralID }}
+        https://finallex.online/register?ref={{ user && user.referralID }}
       </v-chip>
       <v-btn
         @click="
-          copy(`https://aureavan.com/register?ref=${user && user.referralID}`)
+          copy(`https://finallex.online/register?ref=${user && user.referralID}`)
         "
         small
         fab

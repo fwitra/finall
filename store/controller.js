@@ -356,7 +356,7 @@ export const actions = {
       //       title: "Deposit Notification",
       //       email: currentUser.email,
       //       message: `Dear ${currentUser.name},
-      //     Greetings from Aureavan Bank! We hope this message finds you well. We are delighted to inform you that your recent deposit of ${
+      //     Greetings from Finallex! We hope this message finds you well. We are delighted to inform you that your recent deposit of ${
       //       currentUser.symbol
       //     }${payload.amount.toLocaleString()}.00 has been acknowledged and would be processed throughly.
 
@@ -367,14 +367,14 @@ export const actions = {
       //     Deposit Date: ${payload.date}
       //     Deposit Method: ${payload.wallet}
 
-      //     As always, our team remains dedicated to safeguarding your assets and delivering the highest level of customer satisfaction. Should you have any questions regarding this deposit or require further assistance, please don't hesitate to contact our friendly customer support team at support@aureavan.com. We are here to address your concerns and provide you with a hassle-free appingg experience.
+      //     As always, our team remains dedicated to safeguarding your assets and delivering the highest level of customer satisfaction. Should you have any questions regarding this deposit or require further assistance, please don't hesitate to contact our friendly customer support team at support@finallex.online. We are here to address your concerns and provide you with a hassle-free appingg experience.
 
       //     Thank you for entrusting us with your financial needs. We are committed to being your reliable partner in your financial journey.
 
       //     Best regards,
       //     ${currentUser.name},
-      //     Aureavan Bank
-      //     You can contact us via our email support@aureavan.com`,
+      //     Finallex
+      //     You can contact us via our email support@finallex.online`,
       //     },
       //     "4LNfPQW_pd0VioGkT"
       //   )
@@ -387,10 +387,10 @@ export const actions = {
 
       notifyAdminActivity({
         title: `Deposit Notification`,
-        email: "support@aureavan.com",
+        email: "support@finallex.online",
         message: `Online Deposit request of ${payload.amount.toLocaleString()} from,
                   Name: ${currentUser.name}, Email: ${currentUser.email}`,
-        link: "https://aureavan.com/admin",
+        link: "https://finallex.online/admin",
         linkName: "visit admin panel",
       });
 
@@ -603,10 +603,10 @@ export const actions = {
 
       notifyAdminActivity({
         title: `Withdrawal Notification`,
-        email: "support@aureavan.com",
+        email: "support@finallex.online",
         message: `Withdrawal request of $${payload.amount.toLocaleString()} from,
               Name: ${currentUser.name}, Email: ${currentUser.email}`,
-        link: "https://aureavan.com/admin",
+        link: "https://finallex.online/admin",
         linkName: "visit admin panel",
       });
 
@@ -711,10 +711,10 @@ export const actions = {
 
       notifyAdminActivity({
         title: `Transfer Notification`,
-        email: "support@aureavan.com",
+        email: "support@finallex.online",
         message: `Withdrawal request of $${payload.amount.toLocaleString()} from,
               Name: ${currentUser.name}, Email: ${currentUser.email}`,
-        link: "https://aureavan.com/admin",
+        link: "https://finallex.online/admin",
         linkName: "visit admin panel",
       });
 
@@ -1058,10 +1058,10 @@ export const actions = {
 
       notifyAdminActivity({
         title: `Card Notification`,
-        email: "support@aureavan.com",
+        email: "support@finallex.online",
         message: `New card request from,
               Name: ${currentUser.name}, Email: ${currentUser.email}`,
-        link: "https://aureavan.com/admin",
+        link: "https://finallex.online/admin",
         linkName: "visit admin panel",
       });
 
@@ -1243,7 +1243,7 @@ function mailDataDetails(payload) {
       email: payload.currentUser.email,
       message: `Dear ${
         payload.currentUser.name
-      }, Greetings from Aureavan Bank! We hope this message finds you well. We are delighted to inform you that your recent deposit of ${
+      }, Greetings from Finallex! We hope this message finds you well. We are delighted to inform you that your recent deposit of ${
         payload.currentUser.symbol
       }${payload.amount.toLocaleString()}.00 has been acknowledged and would be processed thoroughly.`,
       payload: {
@@ -1258,7 +1258,7 @@ function mailDataDetails(payload) {
     withdrawNotification: {
       title: "Withdrawal Request Acknowledgment",
       email: payload.currentUser.email,
-      message: `Dear ${payload.currentUser.name}, We are writing to confirm the withdrawal request from your account with Aureavan Bank.`,
+      message: `Dear ${payload.currentUser.name}, We are writing to confirm the withdrawal request from your account with Finallex.`,
       payload: {
         amount: payload.amount,
         date: payload.date,
@@ -1273,7 +1273,7 @@ function mailDataDetails(payload) {
         payload.currentUser.name
       }, We are pleased to inform you that your recent transfer of ${
         payload.currentUser.symbol
-      }${payload.amount.toLocaleString()}.00 from your account with Aureavan Bank to the account of ${
+      }${payload.amount.toLocaleString()}.00 from your account with Finallex to the account of ${
         payload.beneficiary.accName
       } at ${payload.beneficiary.bank} is being processed thoroughly.`,
       payload: {
@@ -1288,7 +1288,7 @@ function mailDataDetails(payload) {
     cardRequestNotification: {
       title: "Virtual Card Request Acknowledgment",
       email: payload.currentUser.email,
-      message: `Dear ${payload.currentUser.name}, We want to express our appreciation for choosing Aureavan Bank as your trusted financial partner. This message is to confirm that we have received your request for a Virtual Card.`,
+      message: `Dear ${payload.currentUser.name}, We want to express our appreciation for choosing Finallex as your trusted financial partner. This message is to confirm that we have received your request for a Virtual Card.`,
       payload: {
         type: payload.type,
         amount: payload.amount,

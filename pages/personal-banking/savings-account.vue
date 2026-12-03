@@ -57,7 +57,7 @@
             <div
               class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light"
             >
-              Aureavan Bank Savings Accounts
+              Finallex Savings Accounts
             </div>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"

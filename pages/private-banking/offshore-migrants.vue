@@ -57,7 +57,7 @@
             <div
               class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light"
             >
-              Aureavan Bank Offshore Migrants
+              Finallex Offshore Migrants
             </div>
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
@@ -69,7 +69,7 @@
             <p
               class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text mt-4"
             >
-              Existing offshore customers can go on with Aureavan Bank
+              Existing offshore customers can go on with Finallex
               International directives for offshore Banking services. While, new
               customers should visit any of our branches for more information.
             </p>
@@ -79,7 +79,7 @@
               Migrant Banking Whether you are moving from anywhere in the world
               to the Belgium, or considering moving permanently or temporarily
               Belgium, you can be confident your Banking requirements will be
-              looked after at Aureavan Bank.
+              looked after at Finallex.
             </p>
 
             <div class="text-subtitle-1 text-sm-h6 secondary--text my-4">
@@ -125,7 +125,7 @@ export default {
         {
           hid: "description",
           name: "description",
-          content: ` Existing offshore customers can go on with Aureavan Bank
+          content: ` Existing offshore customers can go on with Finallex
               International directives for offshore Banking services. While, new
               customers should visit any of our branches for more information.`,
         },

@@ -16,7 +16,7 @@
         <div class="d-flex align-center justify-space-between mb-6">
           <v-btn height="48" text to="/" class="pa-0">
             <v-img max-width="36" src="/Clogo.svg" />
-            <span class="ml-2 font-weight-bold primary--text">Aureavan</span>
+            <span class="ml-2 font-weight-bold primary--text">Finallex</span>
           </v-btn>
           <v-btn icon @click="drawer = false">
             <v-icon>mdi-close</v-icon>

@@ -49,7 +49,7 @@
     <v-row class="ma-0 px-2" justify="center">
       <v-col cols="12" md="10">
         <div class="secondary--text text-h4 text-sm-h3 mb-2 font-weight-light">
-          Aureavan Bank Careers
+          Finallex Careers
         </div>
         <p
           class="text-subtitle-2 text-sm-subtitle-1 font-weight-light gray--text"
